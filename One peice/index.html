@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Piece | Grand Line</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>☠ ONE PIECE</h1>
+
+    <nav class="menu">
+        <button class="tab active" data-tab="inicio">Inicio</button>
+        <button class="tab" data-tab="historia">Historia</button>
+        <button class="tab" data-tab="personajes">Personajes</button>
+        <button class="tab" data-tab="fuertes">Más fuertes</button>
+        <button class="tab" data-tab="episodios">Episodios</button>
+    </nav>
+</header>
+
+<main>
+
+<!-- INICIO -->
+<section id="inicio" class="pagina active">
+
+    <div class="portada">
+        <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/luffy.webp"
+             alt="Monkey D. Luffy">
+
+        <div class="portada-contenido">
+            <h2>EL MUNDO DE ONE PIECE</h2>
+            <p>Una aventura por los mares junto a los Sombrero de Paja.</p>
+            <button onclick="abrirTab('personajes')">
+                Conocer personajes
+            </button>
+        </div>
+    </div>
+
+    <h2 class="titulo">¡Bienvenido a Grand Line!</h2>
+
+    <p class="descripcion">
+        Descubre los personajes, sus habilidades,
+        sus aventuras y los secretos del mundo de One Piece.
+    </p>
+
+    <div class="galeria-inicio">
+        <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/zoro.webp" alt="Zoro">
+        <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/nami.webp" alt="Nami">
+        <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/chopper.webp" alt="Chopper">
+        <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/franky.webp" alt="Franky">
+    </div>
+
+</section>
+
+
+<!-- HISTORIA -->
+<section id="historia" class="pagina">
+
+    <h2 class="titulo">¿De qué trata One Piece?</h2>
+
+    <img class="banner"
+         src="https://hugohendrix.github.io/one-piece-codex/assets/arte/luffy.webp"
+         alt="Luffy de One Piece">
+
+    <div class="historia-texto">
+        <p>
+            One Piece es un anime japonés creado por Eiichiro Oda.
+            Cuenta la historia de Monkey D. Luffy, un joven que
+            sueña con convertirse en el Rey de los Piratas.
+        </p>
+
+        <p>
+            Para cumplir su sueño, reúne una tripulación llamada
+            los Piratas de Sombrero de Paja.
+        </p>
+
+        <p>
+            Juntos recorren los mares, conocen nuevas islas,
+            hacen amigos y enfrentan enemigos.
+        </p>
+
+        <p>
+            Su objetivo es encontrar el legendario tesoro
+            llamado One Piece.
+        </p>
+    </div>
+
+    <h2 class="titulo">Temas principales</h2>
+
+    <div class="temas">
+        <article>🏴‍☠️ Aventuras</article>
+        <article>🤝 Amistad</article>
+        <article>🌊 Exploración</article>
+        <article>⚔️ Batallas</article>
+        <article>⭐ Sueños y libertad</article>
+    </div>
+
+</section>
+
+
+<!-- PERSONAJES PRINCIPALES -->
+<section id="personajes" class="pagina">
+
+    <h2 class="titulo">Los Sombrero de Paja</h2>
+
+    <p class="descripcion">
+        Estos son los diez integrantes principales de la tripulación.
+    </p>
+
+    <div class="tarjetas">
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/luffy.webp" alt="Luffy">
+            <div class="tarjeta-info">
+                <h3>Monkey D. Luffy</h3>
+                <p>Capitán de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Sueña con convertirse en el Rey de los Piratas.
+                    Tiene la fruta Hito Hito no Mi, modelo Nika.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/zoro.webp" alt="Zoro">
+            <div class="tarjeta-info">
+                <h3>Roronoa Zoro</h3>
+                <p>Espadachín de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Sueña con convertirse en el mejor espadachín del mundo.
+                    Utiliza el estilo de tres espadas.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/nami.webp" alt="Nami">
+            <div class="tarjeta-info">
+                <h3>Nami</h3>
+                <p>Navegante de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Sueña con dibujar un mapa de todo el mundo.
+                    Utiliza el Clima-Tact.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/usopp.webp" alt="Usopp">
+            <div class="tarjeta-info">
+                <h3>Usopp</h3>
+                <p>Francotirador de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Sueña con convertirse en un valiente guerrero del mar.
+                    Es conocido por su gran puntería.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/sanji.webp" alt="Sanji">
+            <div class="tarjeta-info">
+                <h3>Sanji</h3>
+                <p>Cocinero de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Sueña con encontrar el All Blue.
+                    Combate principalmente con patadas.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/chopper.webp" alt="Chopper">
+            <div class="tarjeta-info">
+                <h3>Tony Tony Chopper</h3>
+                <p>Médico de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Es un reno que comió la fruta Hito Hito no Mi.
+                    Sueña con curar todas las enfermedades.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/robin.webp" alt="Robin">
+            <div class="tarjeta-info">
+                <h3>Nico Robin</h3>
+                <p>Arqueóloga de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Quiere descubrir la verdadera historia del mundo.
+                    Tiene la fruta Hana Hana no Mi.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/franky.webp" alt="Franky">
+            <div class="tarjeta-info">
+                <h3>Franky</h3>
+                <p>Carpintero de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Construyó el Thousand Sunny y tiene un cuerpo cyborg.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/brook.webp" alt="Brook">
+            <div class="tarjeta-info">
+                <h3>Brook</h3>
+                <p>Músico de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Es un esqueleto que volvió a la vida gracias
+                    a la fruta Yomi Yomi no Mi.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/jinbe.webp" alt="Jinbe">
+            <div class="tarjeta-info">
+                <h3>Jinbe</h3>
+                <p>Timonel de la tripulación.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Es un gyojin experto en Karate Gyojin.
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- PERSONAJES MÁS FUERTES -->
+<section id="fuertes" class="pagina">
+
+    <h2 class="titulo">Personajes más poderosos</h2>
+
+    <p class="descripcion">
+        Conoce a algunos de los personajes más poderosos
+        del universo de One Piece.
+    </p>
+
+    <div class="tarjetas">
+
+        <article class="tarjeta">
+            <img data-personaje="Gol D. Roger" alt="Gol D. Roger">
+            <div class="tarjeta-info">
+                <h3>Gol D. Roger</h3>
+                <p>El antiguo Rey de los Piratas.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Fue el pirata que encontró el One Piece y comenzó
+                    la Gran Era de los Piratas.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img data-personaje="Shanks" alt="Shanks">
+            <div class="tarjeta-info">
+                <h3>Shanks</h3>
+                <p>Uno de los Cuatro Emperadores.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Es famoso por su poderoso Haki.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img data-personaje="Kaido" alt="Kaido">
+            <div class="tarjeta-info">
+                <h3>Kaido</h3>
+                <p>Conocido como una de las criaturas más fuertes.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Posee la fruta Uo Uo no Mi, modelo Seiryu.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img data-personaje="Dracule Mihawk" alt="Mihawk">
+            <div class="tarjeta-info">
+                <h3>Dracule Mihawk</h3>
+                <p>El mejor espadachín del mundo.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Es un espadachín de habilidades extraordinarias.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img data-personaje="Monkey D. Garp" alt="Garp">
+            <div class="tarjeta-info">
+                <h3>Monkey D. Garp</h3>
+                <p>Héroe legendario de la Marina.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Es conocido por su enorme fuerza y su Haki.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img data-personaje="Edward Newgate" alt="Barbablanca">
+            <div class="tarjeta-info">
+                <h3>Edward Newgate</h3>
+                <p>Conocido como Barbablanca.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Poseía la fruta Gura Gura no Mi.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img data-personaje="Marshall D. Teach" alt="Barbanegra">
+            <div class="tarjeta-info">
+                <h3>Marshall D. Teach</h3>
+                <p>Conocido como Barbanegra.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Es capaz de utilizar los poderes de dos frutas del diablo.
+                </div>
+            </div>
+        </article>
+
+        <article class="tarjeta">
+            <img src="https://hugohendrix.github.io/one-piece-codex/assets/arte/luffy.webp" alt="Luffy">
+            <div class="tarjeta-info">
+                <h3>Monkey D. Luffy</h3>
+                <p>Capitán de los Sombrero de Paja.</p>
+                <button onclick="mostrarInfo(this)">Ver más</button>
+                <div class="extra" hidden>
+                    Su Gear 5 y su Haki lo convierten en uno de los
+                    personajes más poderosos.
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- EPISODIOS -->
+<section id="episodios" class="pagina">
+
+    <h2 class="titulo">Episodios de One Piece</h2>
+
+    <div class="episodios-box">
+        <h3>Más de 1,000</h3>
+        <h2>EPISODIOS</h2>
+        <p>El anime continúa en emisión.</p>
+    </div>
+
+    <div class="datos">
+        <p><strong>Nombre:</strong> One Piece</p>
+        <p><strong>Creador:</strong> Eiichiro Oda</p>
+        <p><strong>Estreno:</strong> 1999</p>
+        <p><strong>Estudio:</strong> Toei Animation</p>
+        <p><strong>Género:</strong> Aventura, acción y fantasía</p>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h2>☠ ONE PIECE ☠</h2>
+    <p>El viaje hacia el tesoro continúa.</p>
+    <p>Proyecto de fan, sin afiliación oficial.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
